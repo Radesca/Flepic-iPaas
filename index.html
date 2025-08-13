@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLEPIC - Plataforma de Integração Empresarial</title>
+    <meta name="description" content="FLEPIC é uma plataforma de integração empresarial que conecta todos os seus sistemas e aplicações em um único lugar.">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+    <!-- Cookie Banner - SEMPRE VISÍVEL INICIALMENTE -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <i class="fas fa-cookie-bite"></i>
+                <span>Este site utiliza cookies para melhorar sua experiência. Ao continuar navegando, você concorda com nossa <a href="#privacy-policy">Política de Cookies</a>.</span>
+            </div>
+            <div class="cookie-actions">
+                <button id="accept-cookies" class="btn-cookie accept">Aceitar</button>
+                <button id="reject-cookies" class="btn-cookie reject">Rejeitar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-container">
+                <a href="#" class="logo">
+                    <img src="FLEPIC-v2.png" alt="FLEPIC - Integration Platform" class="logo-image">
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="active">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#features">Recursos</a></li>
+                        <li><a href="#how-it-works">Como Funciona</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <button class="mobile-menu-close">
+            <i class="fas fa-times"></i>
+        </button>
+        <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#features">Recursos</a></li>
+            <li><a href="#how-it-works">Como Funciona</a></li>
+            <li><a href="#contact">Contato</a></li>
+        </ul>
+    </div>
+    <div class="mobile-menu-overlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Automatize e Integre Seus Sistemas <span>SEM CÓDIGOS</span></h1>
+                <p class="hero-subtitle">Conecte todos os seus sistemas em um único lugar. Automatize processos e aumente a eficiência operacional.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary btn-hero">
+                        <span class="btn-text">
+                            <i class="fas fa-rocket"></i>
+                            Começar Agora
+                        </span>
+                        <div class="btn-particles">
+                            <span class="particle"></span>
+                            <span class="particle"></span>
+                            <span class="particle"></span>
+                            <span class="particle"></span>
+                        </div>
+                    </a>
+                </div>
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <div class="hero-feature-icon">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="hero-feature-text">Fácil de Usar</div>
+                    </div>
+                    <div class="hero-feature">
+                        <div class="hero-feature-icon">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="hero-feature-text">Suporte 24/7</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="/placeholder.svg?height=500&width=600&text=Plataforma+FLEPIC+Interface" alt="Plataforma FLEPIC - Interface de Integração">
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção do Diagrama - Conecte tudo em um só lugar -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Conecte tudo em um só lugar</h2>
+            <p class="section-subtitle">Veja como a FLEPIC conecta todos os seus sistemas em uma única plataforma centralizada</p>
+            <div class="hero-diagram">
+                <div class="integration-hub">
+                    <div class="hub-center">
+                        <div class="hub-logo">
+                            <span>FLEPIC</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hub-connections">
+                        <div class="connection-item" style="--angle: 0deg;">
+                            <div class="connection-line"></div>
+                            <div class="system-badge">
+                                <i class="fas fa-users"></i>
+                                <span>CRM</span>
+                            </div>
+                        </div>
+                        
+                        <div class="connection-item" style="--angle: 45deg;">
+                            <div class="connection-line"></div>
+                            <div class="system-badge">
+                                <i class="fas fa-building"></i>
+                                <span>ERP</span>
+                            </div>
+                        </div>
+                        
+                        <div class="connection-item" style="--angle: 90deg;">
+                            <div class="connection-line"></div>
+                            <div class="system-badge">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>E-commerce</span>
+                            </div>
+                        </div>
+                        
+                        <div class="connection-item" style="--angle: 135deg;">
+                            <div class="connection-line"></div>
+                            <div class="system-badge">
+                                <i class="fas fa-truck"></i>
+                                <span>Logística</span>
+                            </div>
+                        </div>
+                        
+                        <div class="connection-item" style="--angle: 180deg;">
+                            <div class="connection-line"></div>
+                            <div class="system-badge">
+                                <i class="fas fa-credit-card"></i>
+                                <span>Pagamentos</span>
+                            </div>
+                        </div>
+                        
+                        <div class="connection-item" style="--angle: 225deg;">
+                            <div class="connection-line"></div>
+                            <div class="system-badge">
+                                <i class="fas fa-database"></i>
+                                <span>Database</span>
+                            </div>
+                        </div>
+                        
+                        <div class="connection-item" style="--angle: 270deg;">
+                            <div class="connection-line"></div>
+                            <div class="system-badge">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>BI</span>
+                            </div>
+                        </div>
+                        
+                        <div class="connection-item" style="--angle: 315deg;">
+                            <div class="connection-line"></div>
+                            <div class="system-badge">
+                                <i class="fas fa-cogs"></i>
+                                <span>API</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pulsos animados -->
+                    <div class="pulse-animation"></div>
+                    <div class="pulse-animation" style="animation-delay: 1s;"></div>
+                    <div class="pulse-animation" style="animation-delay: 2s;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="text-center mb-16">
+                <h2 class="section-title">Entre em Contato</h2>
+                <p class="section-subtitle">Estamos prontos para ajudar com suas necessidades de integração.</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <!-- Informações de Contato -->
+                <div class="contact-info-section">
+                    <div class="contact-info-header">
+                        <h3>Fale Conosco</h3>
+                        <p>Nossa equipe está pronta para atender você</p>
+                    </div>
+                    
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h4>Endereço</h4>
+                                <p>Rua das Integrações, 123<br>Centro, Florianópolis - SC<br>CEP: 88010-000</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h4>Telefone</h4>
+                                <p>+55 (48) 3197-4828</p>
+                                <span class="contact-info-note">Seg à Sex, 8h às 18h</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h4>Email</h4>
+                                <p>contato@flepic.com.br</p>
+                                <span class="contact-info-note">Resposta em até 24h</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-info-content">
+                                <h4>Horário de Atendimento</h4>
+                                <p>Segunda à Sexta: 8h às 18h</p>
+                                <span class="contact-info-note">Suporte 24/7 para clientes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Formulário de Contato -->
+                <div class="contact-form-section">
+                    <div class="form-header">
+                        <h3>Solicite uma Demonstração</h3>
+                        <p>Preencha o formulário e nossa equipe entrará em contato</p>
+                    </div>
+                    
+                    <form id="contactForm" class="modern-form" novalidate>
+                        
+                        <div class="form-group">
+                            <label for="name">Nome Completo *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="form-error"></span>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Corporativo *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="form-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefone</label>
+                                <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000">
+                                <span class="form-error"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Empresa *</label>
+                            <input type="text" id="company" name="company" required>
+                            <span class="form-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Sistema que precisa integrar *</label>
+                            <div class="integration-systems-grid">
+                                <div class="system-option" data-value="erp">
+                                    <input type="radio" id="system-erp" name="system" value="erp" required>
+                                    <label for="system-erp">
+                                        <i class="fas fa-building"></i>
+                                        <span>ERP</span>
+                                    </label>
+                                </div>
+                                <div class="system-option" data-value="crm">
+                                    <input type="radio" id="system-crm" name="system" value="crm" required>
+                                    <label for="system-crm">
+                                        <i class="fas fa-users"></i>
+                                        <span>CRM</span>
+                                    </label>
+                                </div>
+                                <div class="system-option" data-value="ecommerce">
+                                    <input type="radio" id="system-ecommerce" name="system" value="ecommerce" required>
+                                    <label for="system-ecommerce">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>E-commerce</span>
+                                    </label>
+                                </div>
+                                <div class="system-option" data-value="wms">
+                                    <input type="radio" id="system-wms" name="system" value="wms" required>
+                                    <label for="system-wms">
+                                        <i class="fas fa-warehouse"></i>
+                                        <span>WMS</span>
+                                    </label>
+                                </div>
+                                <div class="system-option" data-value="bi">
+                                    <input type="radio" id="system-bi" name="system" value="bi" required>
+                                    <label for="system-bi">
+                                        <i class="fas fa-chart-bar"></i>
+                                        <span>BI</span>
+                                    </label>
+                                </div>
+                                <div class="system-option" data-value="payment">
+                                    <input type="radio" id="system-payment" name="system" value="payment" required>
+                                    <label for="system-payment">
+                                        <i class="fas fa-credit-card"></i>
+                                        <span>Pagamentos</span>
+                                    </label>
+                                </div>
+                                <div class="system-option" data-value="marketplace">
+                                    <input type="radio" id="system-marketplace" name="system" value="marketplace" required>
+                                    <label for="system-marketplace">
+                                        <i class="fas fa-store"></i>
+                                        <span>Marketplace</span>
+                                    </label>
+                                </div>
+                                <div class="system-option" data-value="api">
+                                    <input type="radio" id="system-api" name="system" value="api" required>
+                                    <label for="system-api">
+                                        <i class="fas fa-code"></i>
+                                        <span>APIs</span>
+                                    </label>
+                                </div>
+                                <div class="system-option" data-value="others">
+                                    <input type="radio" id="system-others" name="system" value="others" required>
+                                    <label for="system-others">
+                                        <i class="fas fa-ellipsis-h"></i>
+                                        <span>OUTROS...</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <span class="form-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Descreva seu projeto *</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Conte-nos mais sobre suas necessidades de integração..." required></textarea>
+                            <span class="form-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="recaptcha-container">
+                                <div class="g-recaptcha" data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI"></div>
+                                <span class="form-error"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="privacy-notice">
+                                <input type="checkbox" id="privacy" name="privacy" required>
+                                <label for="privacy">
+                                    Concordo com a <a href="#privacy-policy" onclick="openPrivacyPolicy()">Política de Privacidade</a> e autorizo o contato da FLEPIC *
+                                </label>
+                                <span class="form-error"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="submit-btn">
+                                <span class="btn-text">Solicitar Demonstração</span>
+                                <span class="btn-loading">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                    Enviando...
+                                </span>
+                            </button>
+                            <p class="form-note">
+                                <i class="fas fa-shield-alt"></i>
+                                Seus dados estão protegidos e não serão compartilhados
+                            </p>
+                        </div>
+                    </form>
+                    
+                    <!-- Mensagem de Sucesso -->
+                    <div id="success-message" class="success-message" style="display: none;">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Mensagem Enviada com Sucesso!</h3>
+                        <p>Obrigado pelo seu interesse na FLEPIC. Nossa equipe entrará em contato em até 24 horas.</p>
+                        <button type="button" class="btn-secondary" onclick="resetForm()">Enviar Nova Mensagem</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrossel de Imagens -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Veja a Plataforma em Ação</h2>
+            <p class="section-subtitle">Conheça as principais funcionalidades da FLEPIC através de imagens da nossa plataforma</p>
+            <div class="carousel-container">
+                <div class="carousel">
+                    <div class="carousel-slide active">
+                        <img src="/placeholder.svg?height=400&width=800&text=Monitoramento+em+Tempo+Real" alt="Monitoramento">
+                        <div class="carousel-caption">
+                            <h3>Monitoramento em Tempo Real</h3>
+                            <p>Acompanhe todas as suas integrações em um painel unificado</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="/placeholder.svg?height=400&width=800&text=Gestão+de+Faturamento" alt="Fatura">
+                        <div class="carousel-caption">
+                            <h3>Gestão de Faturamento</h3>
+                            <p>Automatize processos de faturamento entre sistemas</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="/placeholder.svg?height=400&width=800&text=Fluxos+de+Trabalho" alt="Fluxos">
+                        <div class="carousel-caption">
+                            <h3>Fluxos de Trabalho</h3>
+                            <p>Crie e gerencie fluxos complexos de forma visual</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">Sobre a FLEPIC</h2>
+            <p class="section-subtitle">Somos especialistas em integração de sistemas, ajudando empresas a conectar suas aplicações e otimizar seus processos de negócio.</p>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 class="about-title">Transformando a maneira como as empresas se conectam</h3>
+                    <p class="about-description">A FLEPIC nasceu da necessidade de simplificar a integração entre sistemas empresariais. Nossa plataforma permite que empresas de todos os tamanhos conectem suas aplicações de forma rápida e segura, eliminando silos de informação e automatizando processos críticos.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div>
+                                <h4 class="about-feature-title">Integração Simplificada</h4>
+                                <p class="about-feature-description">Conecte sistemas sem conhecimento técnico avançado.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <i class="fas fa-desktop"></i>
+                            </div>
+                            <div>
+                                <h4 class="about-feature-title">Monitoramento em Tempo Real</h4>
+                                <p class="about-feature-description">Acompanhe todas as integrações em um único painel.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="about-feature-title">Segurança Avançada</h4>
+                                <p class="about-feature-description">Proteção de dados em conformidade com regulamentações.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="about-feature-title">Implementação Rápida</h4>
+                                <p class="about-feature-description">Comece a integrar seus sistemas em minutos, não meses.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="/placeholder.svg?height=400&width=500&text=Sobre+FLEPIC" alt="Plataforma FLEPIC">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recursos Section -->
+    <section id="features" class="features section">
+        <div class="container">
+            <h2 class="section-title">Recursos Principais</h2>
+            <p class="section-subtitle">Nossa plataforma oferece uma ampla gama de recursos para atender às necessidades de integração da sua empresa.</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="feature-title">Conectores Pré-construídos</h3>
+                    <p class="feature-description">Mais de 200 conectores prontos para uso com os principais sistemas do mercado, como ERP, CRM, e-commerce e muito mais.</p>
+                    <a href="#" class="feature-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3 class="feature-title">Mapeamento Visual</h3>
+                    <p class="feature-description">Interface drag-and-drop para mapear campos entre sistemas, sem necessidade de codificação complexa.</p>
+                    <a href="#" class="feature-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Transformação de Dados</h3>
+                    <p class="feature-description">Ferramentas poderosas para transformar, enriquecer e validar dados durante o processo de integração.</p>
+                    <a href="#" class="feature-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="feature-title">Monitoramento e Alertas</h3>
+                    <p class="feature-description">Painel de controle centralizado para monitorar todas as integrações e receber alertas em caso de falhas.</p>
+                    <a href="#" class="feature-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="feature-title">Automação de Processos</h3>
+                    <p class="feature-description">Crie fluxos de trabalho automatizados entre sistemas para eliminar tarefas manuais e reduzir erros.</p>
+                    <a href="#" class="feature-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3 class="feature-title">Segurança e Conformidade</h3>
+                    <p class="feature-description">Proteção de dados em conformidade com LGPD, GDPR e outras regulamentações, com criptografia de ponta a ponta.</p>
+                    <a href="#" class="feature-link">Saiba mais <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona Section -->
+    <section id="how-it-works" class="how-it-works section">
+        <div class="container">
+            <h2 class="section-title">Como Funciona</h2>
+            <p class="section-subtitle">Conheça o modelo de integração Hub disponível na plataforma FLEPIC.</p>
+            <div class="how-it-works-tabs">
+                <button class="tab-button active" data-tab="tab1">Hub de Integração</button>
+            </div>
+            <div class="tab-content active" id="tab1">
+                <div class="video-container">
+                    <div class="video-placeholder">
+                        <button class="video-play-button">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <div class="video-text">Clique para assistir ao vídeo explicativo</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Casos de Uso -->
+    <section class="use-cases section">
+        <div class="container">
+            <h2 class="section-title">Casos de Uso</h2>
+            <p class="section-subtitle">Descubra como empresas de diferentes setores utilizam a FLEPIC para resolver seus desafios de integração.</p>
+            
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="use-case-title">E-commerce</h3>
+                    <p class="use-case-description">Integração entre lojas online, ERPs, sistemas de pagamento e logística para uma experiência omnichannel.</p>
+                    <a href="#" class="use-case-link">Ver caso <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3 class="use-case-title">Manufatura</h3>
+                    <p class="use-case-description">Conectando sistemas de produção, controle de qualidade, gestão de estoque e cadeia de suprimentos.</p>
+                    <a href="#" class="use-case-link">Ver caso <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3 class="use-case-title">Saúde</h3>
+                    <p class="use-case-description">Integração de sistemas de prontuário eletrônico, faturamento, agendamento e equipamentos médicos.</p>
+                    <a href="#" class="use-case-link">Ver caso <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3 class="use-case-title">Financeiro</h3>
+                    <p class="use-case-description">Conectando sistemas bancários, processamento de pagamentos, análise de risco e compliance.</p>
+                    <a href="#" class="use-case-link">Ver caso <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section">
+        <div class="container">
+            <h2 class="cta-title">Pronto para transformar sua integração de sistemas?</h2>
+            <p class="cta-subtitle">Comece hoje mesmo a conectar todos os seus sistemas e aplicações com a plataforma FLEPIC.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-white">Começar Agora</a>
+                <a href="#contact" class="btn btn-outline-white">Agendar Demonstração</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="footer-logo">
+                        <img src="FLEPIC v1.png" alt="FLEPIC - Integration Platform" class="logo-image">
+                    </a>
+                    <p class="footer-description">Plataforma de integração empresarial que conecta todos os seus sistemas e aplicações em um único lugar, automatizando processos e aumentando a eficiência operacional.</p>
+                    <div class="footer-social">
+                        <a href="#" class="footer-social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="footer-social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-column">
+                    <h3 class="footer-title">Empresa</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Carreiras</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Parceiros</a></li>
+                        <li><a href="#">Imprensa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-column">
+                    <h3 class="footer-title">Produto</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Recursos</a></li>
+                        <li><a href="#">Conectores</a></li>
+                        <li><a href="#">Roadmap</a></li>
+                        <li><a href="#">Changelog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-column">
+                    <h3 class="footer-title">Suporte</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Status</a></li>
+                        <li><a href="#">Contato</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#privacy-policy" onclick="openPrivacyPolicy()">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 FLEPIC. Todos os direitos reservados.</p>
+                <div class="footer-bottom-links">
+                    <a href="#" onclick="openTermsOfService()">Termos de Serviço</a>
+                    <a href="#privacy-policy" onclick="openPrivacyPolicy()">Política de Privacidade</a>
+                    <a href="#" onclick="openCookiePolicy()">Política de Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Privacy Policy Modal -->
+    <div id="privacy-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Política de Privacidade</h2>
+                <span class="modal-close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <h3>1. Informações que Coletamos</h3>
+                <p>Coletamos informações que você nos fornece diretamente, como nome, email, telefone e empresa quando você preenche nossos formulários de contato.</p>
+                
+                <h3>2. Como Usamos suas Informações</h3>
+                <p>Utilizamos suas informações para:</p>
+                <ul>
+                    <li>Responder às suas solicitações de contato</li>
+                    <li>Fornecer demonstrações de nossos produtos</li>
+                    <li>Enviar informações sobre nossos serviços</li>
+                    <li>Melhorar nossos produtos e serviços</li>
+                </ul>
+                
+                <h3>3. Compartilhamento de Informações</h3>
+                <p>Não vendemos, alugamos ou compartilhamos suas informações pessoais com terceiros, exceto quando necessário para fornecer nossos serviços ou quando exigido por lei.</p>
+                
+                <h3>4. Segurança</h3>
+                <p>Implementamos medidas de segurança técnicas e organizacionais para proteger suas informações pessoais contra acesso não autorizado, alteração, divulgação ou destruição.</p>
+                
+                <h3>5. Seus Direitos</h3>
+                <p>Você tem o direito de acessar, corrigir, excluir ou portar suas informações pessoais. Entre em contato conosco para exercer esses direitos.</p>
+                
+                <h3>6. Contato</h3>
+                <p>Para questões sobre esta política, entre em contato: contato@flepic.com.br</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms of Service Modal -->
+    <div id="terms-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Termos de Serviço</h2>
+                <span class="modal-close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <h3>1. Aceitação dos Termos</h3>
+                <p>Ao utilizar nossos serviços, você concorda com estes termos de serviço.</p>
+                
+                <h3>2. Descrição do Serviço</h3>
+                <p>A FLEPIC oferece uma plataforma de integração empresarial que conecta sistemas e aplicações.</p>
+                
+                <h3>3. Uso Aceitável</h3>
+                <p>Você concorda em usar nossos serviços apenas para fins legais e de acordo com estes termos.</p>
+                
+                <h3>4. Propriedade Intelectual</h3>
+                <p>Todo o conteúdo e tecnologia da FLEPIC são protegidos por direitos autorais e outras leis de propriedade intelectual.</p>
+                
+                <h3>5. Limitação de Responsabilidade</h3>
+                <p>A FLEPIC não será responsável por danos indiretos, incidentais ou consequenciais decorrentes do uso de nossos serviços.</p>
+                
+                <h3>6. Modificações</h3>
+                <p>Reservamos o direito de modificar estes termos a qualquer momento. As alterações entrarão em vigor imediatamente após a publicação.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cookie Policy Modal -->
+    <div id="cookie-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Política de Cookies</h2>
+                <span class="modal-close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <h3>O que são Cookies?</h3>
+                <p>Cookies são pequenos arquivos de texto armazenados em seu dispositivo quando você visita nosso site.</p>
+                
+                <h3>Como Usamos Cookies</h3>
+                <p>Utilizamos cookies para:</p>
+                <ul>
+                    <li>Melhorar a funcionalidade do site</li>
+                    <li>Analisar o tráfego do site</li>
+                    <li>Personalizar sua experiência</li>
+                    <li>Lembrar suas preferências</li>
+                </ul>
+                
+                <h3>Tipos de Cookies</h3>
+                <p><strong>Cookies Essenciais:</strong> Necessários para o funcionamento básico do site.</p>
+                <p><strong>Cookies de Análise:</strong> Nos ajudam a entender como você usa nosso site.</p>
+                <p><strong>Cookies de Marketing:</strong> Usados para mostrar anúncios relevantes.</p>
+                
+                <h3>Gerenciar Cookies</h3>
+                <p>Você pode controlar e/ou excluir cookies conforme desejar através das configurações do seu navegador.</p>
+                
+                <h3>Contato</h3>
+                <p>Para questões sobre cookies: contato@flepic.com.br</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
